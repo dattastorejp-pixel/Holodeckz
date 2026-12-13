@@ -1,0 +1,6 @@
+{
+  "name": "Helldeck",
+  "description": "Dark gothic roguelite deckbuilder and 4x4 tactical auto-battler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
